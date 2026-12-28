@@ -2,7 +2,7 @@
 //   bun trials/serve.ts [stage] [port]     e.g. `bun trials/serve.ts main 3000`
 // /            -> index of trials
 // /N/...       -> trials/<stage>/NN-<slug>/...  (with a floating prev/next bar)
-// anything else -> repo root (so /img/*, /brian/, /grant/, /paula/ work)
+// anything else -> repo root (so /img/*, /brian/, /justin/, /paula/ work)
 import { readdirSync, statSync } from "node:fs";
 import { join, resolve, normalize } from "node:path";
 

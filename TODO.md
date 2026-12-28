@@ -5,7 +5,7 @@
 - **Main page: chosen theme is #3 Aerial** (HTML5 UP, CC BY 3.0 — credit required).
   Working copy: `trials/main/03-aerial/index.html`; run `bun trials/serve.ts main 3000`.
   Changes from stock: diagonal-line overlay removed, faster intro animation, sibling cards with
-  face-cropped thumbnails (order: Brian, Paula, Grant), compact card layout on mobile.
+  face-cropped thumbnails (order: Paula, Grant (Justin), Brian; Grant links to /justin/), compact card layout on mobile.
 - **Colour reference — liked #18 Grayscale's palette** (Start Bootstrap, MIT); may reuse later.
   Theme source kept at `trials/_src/sb-grayscale/`.
   - primary (teal): `#64a19d`
@@ -17,10 +17,10 @@
 ## Verification (later)
 
 - [ ] **Browser-test the 5 cleanup commits** (`59ed90e`..`09742fa`) — check each page
-      (`/`, `/brian/`, `/brian/zpm/`, `/brian/wishlist/`, `/brian/heart/`, `/grant/`, `/paula/`)
+      (`/`, `/brian/`, `/brian/zpm/`, `/brian/wishlist/`, `/brian/heart/`, `/justin/` (was `/grant/`), `/paula/`)
       for layout regressions, 404s in the network tab, and console errors:
   - [ ] `59ed90e` leftover files removed — nothing should be affected
-  - [ ] `65bb59e` contact forms removed — brian contact info/socials intact; grant nav/layout OK without contact section
-  - [ ] `5484f78` shared libraries — jQuery 3.7.1, Font Awesome 4.7 (icons still render on brian/grant), shared Bootstrap 3 JS, shared jquery-easing (smooth scroll on grant/paula)
-  - [ ] `662389a` missing-file references removed — paula gallery/slider, grant portfolio modal, brian about section
+  - [ ] `65bb59e` contact forms removed — brian contact info/socials intact; justin nav/layout OK without contact section
+  - [ ] `5484f78` shared libraries — jQuery 3.7.1, Font Awesome 4.7 (icons still render on brian/justin), shared Bootstrap 3 JS, shared jquery-easing (smooth scroll on justin/paula)
+  - [ ] `662389a` missing-file references removed — paula gallery/slider, justin portfolio modal, brian about section
   - [ ] `09742fa` legacy IE shims removed — nothing should be affected
