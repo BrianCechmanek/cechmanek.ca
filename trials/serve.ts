@@ -30,9 +30,10 @@ async function fileResponse(base: string, rel: string): Promise<Response | null>
 }
 
 function trialBar(n: number) {
-  const t = byN.get(n)!;
-  const prev = byN.has(n - 1) ? `<a href="/${n - 1}/">&larr; ${n - 1}</a>` : `<span></span>`;
-  const next = byN.has(n + 1) ? `<a href="/${n + 1}/">${n + 1} &rarr;</a>` : `<span></span>`;
+  const i = trials.findIndex((x) => x.n === n);
+  const t = trials[i]!, p = trials[i - 1], q = trials[i + 1];
+  const prev = p ? `<a href="/${p.n}/">&larr; ${p.n}</a>` : `<span></span>`;
+  const next = q ? `<a href="/${q.n}/">${q.n} &rarr;</a>` : `<span></span>`;
   return `<div id="__trialbar" style="position:fixed;right:12px;bottom:12px;z-index:2147483647;display:flex;gap:14px;align-items:center;padding:6px 14px;border-radius:999px;background:rgba(0,0,0,.78);color:#fff;font:13px/1.4 system-ui,sans-serif;box-shadow:0 2px 10px rgba(0,0,0,.3)">
 ${prev}<a href="/" title="all trials">#${n} ${t.slug}</a>${next}
 <button onclick="this.parentNode.remove()" style="all:unset;cursor:pointer;opacity:.6" title="hide">&times;</button>

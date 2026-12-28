@@ -1,5 +1,17 @@
 # TODO
 
+## Theme trials
+
+- **Main page shortlist:** #1 Identity, #3 Aerial, #7 Multiverse (HTML5 UP, CC BY 3.0 — credit required).
+  Trial pages in `trials/main/`; run `bun trials/serve.ts main 3000`.
+- **Colour reference — liked #18 Grayscale's palette** (Start Bootstrap, MIT); may reuse later.
+  Theme source kept at `trials/_src/sb-grayscale/`.
+  - primary (teal): `#64a19d`
+  - dark text: `#212529`; muted: `#6c757d`; light bg: `#f8f9fa`; borders: `#dee2e6`
+  - black sections: `#000`, with gradients `rgba(0,0,0,.3) → rgba(0,0,0,.7) → #000` over a greyscale hero photo
+  - secondary accents defined in the theme: `#a16468` (rose), `#67c29c` (green), `#e4c662` (gold), `#7464a1` (violet), `#1cabc4` (cyan)
+  - fonts: Varela Round (headings/nav), Nunito (body)
+
 ## Verification (later)
 
 - [ ] **Browser-test the 5 cleanup commits** (`59ed90e`..`09742fa`) — check each page
