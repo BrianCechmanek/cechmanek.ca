@@ -1,0 +1,3 @@
+# Grant's page moved to /justin/ - keep old links working
+/grant     /justin/        301
+/grant/*   /justin/:splat  301

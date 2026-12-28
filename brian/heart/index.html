@@ -1,5 +1,11 @@
-<html>
-<canvas id='heartCanvas' width='100%' height='100%'></canvas>
+<html lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" href="data:,">
+    <style>html, body { margin: 0; } canvas { display: block; }</style>
+</head>
+<body>
+<canvas id='heartCanvas'></canvas>
 <script>
     const endAngle = 226;
     let canvas = document.getElementById('heartCanvas');
@@ -7,13 +13,13 @@
     let counter = 60;
     let radius, tx, ty;
 
-    canvas.width = document.body.clientWidth; //document.width is obsolete
-    canvas.height = document.body.clientHeight; //document.height is obsolete
+    canvas.width = window.innerWidth;
+    canvas.height = window.innerHeight;
     canvasW = canvas.width;
     canvasH = canvas.height;
 
 
-    context.font = "60px Arial";
+    context.font = `${Math.min(60, canvasW / 11)}px Arial`;
     context.strokeStyle = 'black';
     context.textAlign = "center";
     context.fillText("HAPPY V-DAY MB!", canvasW/2, canvasH/2);
@@ -55,4 +61,5 @@
         context.translate(tx, ty);
     }
 </script>
+</body>
 </html>

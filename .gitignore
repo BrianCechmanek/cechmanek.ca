@@ -1,0 +1,11 @@
+# secrets and local build artifacts
+.env
+dist/
+node_modules/
+.DS_Store
+
+# Original photo retained locally: contains location metadata; the stripped thumbnail is published.
+brian/img/brian-feb2025-elbow-falls.jpg
+
+# local theme reference files
+trials/

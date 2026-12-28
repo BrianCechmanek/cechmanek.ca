@@ -3,20 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
 <title>ZPM cluster</title>
 <meta name="description" content="Personal Project page: Zero Pi Model Cluster">
 <meta name="author" content="Brian Cechmanek">
 
-<!-- Favicons
-    ================================================== -->
-<link rel="shortcut icon" href="../img/favicon.ico" type="image/x-icon">
-<link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
-<link rel="apple-touch-icon" sizes="72x72" href="../img/apple-touch-icon-72x72.png">
-<link rel="apple-touch-icon" sizes="114x114" href="../img/apple-touch-icon-114x114.png">
-
 <!-- Bootstrap -->
 <link rel="stylesheet" type="text/css"  href="../css/bootstrap.css">
-<link rel="stylesheet" type="text/css" href="../fonts/font-awesome/css/font-awesome.css">
+<link rel="stylesheet" type="text/css" href="../../vendor/font-awesome/css/font-awesome.min.css">
 
 <!-- Stylesheet
     ================================================== -->
@@ -24,7 +18,12 @@
 <link rel="stylesheet" type="text/css" href="../css/prettyPhoto.css">
 <link href='https://fonts.googleapis.com/css?family=Lato:400,700,900,300' rel='stylesheet' type='text/css'>
 <link href='https://fonts.googleapis.com/css?family=Open+Sans:400,700,800,600,300' rel='stylesheet' type='text/css'>
-<script type="text/javascript" src="../js/modernizr.custom.js"></script>
+<style>
+  .section-title h2 { line-height: 1.2; }
+  .container { overflow-wrap: anywhere; }
+  pre { overflow-x: auto; }
+  table { max-width: 100%; }
+</style>
 </head>
 
 <body id="page-top" data-spy="scroll" data-target=".navbar-fixed-top">
@@ -33,11 +32,11 @@
   <nav class="navbar navbar-custom">
     <div class="container">
       <div class="navbar-header">
-        <button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-main-collapse"> <i class="fa fa-bars"></i> </button>
+        <button type="button" class="navbar-toggle" aria-label="Toggle navigation" aria-controls="zpm-menu" aria-expanded="false"> <i class="fa fa-bars" aria-hidden="true"></i> </button>
         <a class="navbar-brand page-scroll" href="../">Brian</a> </div>
 
       <!-- Collect the nav links, forms, and other content for toggling -->
-      <div class="collapse navbar-collapse navbar-right navbar-main-collapse">
+      <div id="zpm-menu" class="collapse navbar-collapse navbar-right navbar-main-collapse">
         <ul class="nav navbar-nav">
           <!-- Hidden li included to remove active class from about link when scrolled up past about section -->
           <li class="hidden"> <a href="#page-top"></a> </li>
@@ -46,7 +45,7 @@
           <li> <a class="page-scroll" href="../index.html#skills">Skills</a> </li>
           <li> <a class="page-scroll" href="../index.html#portfolio">Portfolio</a> </li>
           <li> <a class="page-scroll" href="../index.html#resume">Resume</a> </li>
-          <li> <a class="page-scroll" href="../index.html#contact">Contact</a> </li>
+          <li> <a class="page-scroll" href="../index.html#footer">Links</a> </li>
         </ul>
       </div>
     </div>
@@ -660,9 +659,16 @@
 
 </div>   <!-- close id='ZPMc"' -->
 
-<!-- <div class="col-md-12 text-center"><img src="img/Brian-profile.png" class="img-responsive"></div> -->
 
 
+<script>
+  const menuButton = document.querySelector('.navbar-toggle');
+  const menu = document.getElementById('zpm-menu');
+  menuButton.addEventListener('click', () => {
+    const open = menu.classList.toggle('in');
+    menuButton.setAttribute('aria-expanded', String(open));
+  });
+</script>
 </body>
 
 </html>
