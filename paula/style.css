@@ -171,11 +171,13 @@ dialog.lightbox .lb-close { top: 1.5rem; right: 1rem; transform: none; }
 
 /* Footer: mountain strip */
 footer.sky { padding: 4rem 0 11rem; text-align: center; }
+footer.sky .container { text-shadow: 0 1px 5px rgba(0, 0, 0, 0.9); }
 footer.sky .bg { animation-duration: 90s; }
 footer .links { display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap; margin-bottom: 1rem; }
-footer .links a { display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.5rem 1.2rem; border: 1px solid var(--line); border-radius: var(--radius); text-decoration: none; font-weight: 400; }
-footer .links a:hover { background: rgba(255, 255, 255, 0.15); }
-footer .credits { font-size: 0.85rem; opacity: 0.8; margin: 0; }
+footer .links a { display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.5rem 1.2rem; border: 1px solid var(--line); border-radius: var(--radius); background: rgba(29, 58, 75, 0.93); text-decoration: none; text-shadow: none; font-weight: 400; }
+footer .links a:hover, footer .links a:focus-visible { background: #fff; color: #1d3a4b; }
+footer a:focus-visible { outline: 2px solid #fff; outline-offset: 4px; }
+footer .credits { font-size: 0.85rem; margin: 0; }
 footer .credits a { border-bottom: 1px dotted; text-decoration: none; }
 
 /* Scroll reveal */

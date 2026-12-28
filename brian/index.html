@@ -1,15 +1,15 @@
 <!DOCTYPE html>
 <!--
-	Brian Cechmanek: personal page.
+	Brian Erdei: personal page.
 	Look based on "Aerial" by HTML5 UP | html5up.net | @ajlkn (CC BY 3.0, html5up.net/license)
 -->
 <html lang="en">
 <head>
 	<meta charset="utf-8" />
 	<meta name="viewport" content="width=device-width, initial-scale=1" />
-	<title>Brian Cechmanek - Data Scientist</title>
-	<meta name="description" content="Brian Cechmanek: Data Scientist &amp; Social Enterprise Innovator." />
-	<meta name="author" content="Brian Cechmanek" />
+	<title>Brian Erdei (form. Cechmanek) - AI Engineer</title>
+	<meta name="description" content="Brian Erdei (form. Cechmanek): AI Engineer &amp; Tinkerer" />
+	<meta name="author" content="Brian Erdei" />
 	<link rel="icon" href="data:," />
 	<link rel="stylesheet" href="style.css" />
 </head>
@@ -20,17 +20,16 @@
 		<div class="bg" aria-hidden="true"></div>
 		<a class="home-link" href="../">&larr; The Cechmaneks</a>
 		<div class="intro">
-			<img class="portrait" src="/brian/img/Brian-profile.png" alt="Brian Cechmanek" />
+			<img class="portrait" src="/brian/img/brian-elbow-falls-thumbnail.jpg" alt="Brian Erdei at Elbow Falls" />
 			<p class="greeting">Glad to have you here.</p>
-			<h1><span>I&rsquo;m</span> Brian Cechmanek</h1>
-			<p class="roles"><span class="nw">Data Scientist</span> <span class="sep">&amp;</span> <span class="nw">Social Enterprise Innovator</span></p>
+			<h1><span class="name-intro">I&rsquo;m</span> Brian Erdei <span class="former-name">(<em>form.</em> Cechmanek)</span></h1>
+			<p class="roles"><span class="nw">AI Engineer</span> <span class="sep">&amp;</span> <span class="nw">Tinkerer</span></p>
 			<nav aria-label="Sections">
 				<ul class="pills">
 					<li><a href="#about">About</a></li>
 					<li><a href="#skills">Skills</a></li>
-					<li><a href="#portfolio">Portfolio</a></li>
+					<li><a href="#past-projects">Past Projects: The <em>Before (LLM) Times</em></a></li>
 					<li><a href="#resume">Resume</a></li>
-					<li><a href="#contact">Contact</a></li>
 				</ul>
 			</nav>
 		</div>
@@ -41,8 +40,8 @@
 		<section class="block" id="about">
 			<div class="container about reveal">
 				<h2>About Me</h2>
-				<p>Image analysis and processing, turned computer vision scientist, I am now working in multiple areas of NLP and text processing. I care about deploying production code, documentation (yes, really), and <em>actually looking</em> at the data.</p>
-				<p class="motto">I love good data, and I <em>hate</em> bad statistics.</p>
+				<p>I build agentic AI and machine learning systems, from early experiments through to production software. My background spans data science, natural language processing and computer vision, and these days I&rsquo;m focused on building and evaluating AI-powered applications. I care about shipping reliable code, clear documentation (yes, really), and <em>actually looking</em> at the data.</p>
+				<p class="motto">I love good data, and I hate bad statistics.</p>
 			</div>
 		</section>
 
@@ -52,93 +51,35 @@
 				<header class="reveal">
 					<h2>Skills</h2>
 				</header>
-				<ul class="skills">
-					<li class="skill reveal" style="--p: 95"><span class="pct">95</span><span class="label">Python- Pandas/Numpy/SciPy</span><span class="bar" aria-hidden="true"></span></li>
-					<li class="skill reveal" style="--p: 80"><span class="pct">80</span><span class="label">ScikitLearn, Tensorflow, Keras</span><span class="bar" aria-hidden="true"></span></li>
-					<li class="skill reveal" style="--p: 70"><span class="pct">70</span><span class="label">Java/Scala - Hadoop/Spark/Parquet</span><span class="bar" aria-hidden="true"></span></li>
-					<li class="skill reveal" style="--p: 65"><span class="pct">65</span><span class="label">Visualizations (D3.js, Bokeh, Seaborn, Matplotlib, Plotly)</span><span class="bar" aria-hidden="true"></span></li>
-					<li class="skill reveal" style="--p: 60"><span class="pct">60</span><span class="label">(My)SQL, MongoDB</span><span class="bar" aria-hidden="true"></span></li>
-					<li class="skill reveal" style="--p: 30"><span class="pct">30</span><span class="label">Exciting Interactive Websites</span><span class="bar" aria-hidden="true"></span></li>
-				</ul>
-			</div>
-		</section>
-
-		<!-- Portfolio -->
-		<section class="block on-sky" id="portfolio">
-			<div class="container">
-				<header class="reveal">
-					<h2>Portfolio</h2>
-				</header>
-				<div class="filters reveal" role="group" aria-label="Filter projects">
-					<button type="button" data-filter="*" aria-pressed="true">All</button>
-					<button type="button" data-filter="ds" aria-pressed="false">Data Science</button>
-					<button type="button" data-filter="code" aria-pressed="false">Code</button>
-					<button type="button" data-filter="social" aria-pressed="false">Social good</button>
-				</div>
-				<div class="works">
-					<article class="work reveal" data-cat="social">
-						<button class="shot" data-lightbox="portfolio" data-src="/brian/img/portfolio/tom-large.png" data-caption="72-hour makeathon addressing neglected challenges. Help one, help many."><img src="/brian/img/portfolio/tom-small.png" alt="TOM:CGY Makeathon" loading="lazy" /></button>
-						<div class="body">
-							<h3>Tikkun Olam Makers: Alberta</h3>
-							<p class="sub">Co-founder and Organizer</p>
-							<p>72-hour makeathon addressing neglected challenges. Help one, help many.</p>
-						</div>
+				<div class="skills">
+					<article class="skill reveal">
+						<h3>Agentic AI &amp; LLMs</h3>
+						<ul>
+							<li>Agentic systems and custom harnesses</li>
+							<li>AI evaluation, benchmarking and quality tracking</li>
+							<li>Retrieval-augmented generation, HyDE and re-ranking</li>
+							<li>Structured extraction with Azure OpenAI</li>
+							<li>LangSmith, Coralogix and OpenTelemetry</li>
+						</ul>
 					</article>
-					<article class="work reveal" data-cat="">
-						<button class="shot" data-lightbox="portfolio" data-src="/brian/img/portfolio/alta-large.png" data-caption="Mechanical engineering consultation, fabrication, inspection, and product design company in natural gas physical separator and filtration packages."><img src="/brian/img/portfolio/alta-small.png" alt="Engineering Consulting Services" loading="lazy" /></button>
-						<div class="body">
-							<h3>Co-founder &amp; COO</h3>
-							<p class="sub">Engineering and Consulting Services</p>
-							<p>Mechanical engineering consultation, fabrication, inspection, and product design company in natural gas physical separator and filtration packages.</p>
-						</div>
+					<article class="skill reveal">
+						<h3>Machine Learning &amp; Data Science</h3>
+						<ul>
+							<li>Natural language processing and text classification</li>
+							<li>Deep learning and synthetic data generation</li>
+							<li>Computer vision and image analysis</li>
+							<li>PyTorch, scikit-learn, spaCy and Hugging Face</li>
+							<li>NumPy, SciPy and Pandas</li>
+						</ul>
 					</article>
-					<article class="work reveal" data-cat="ds">
-						<button class="shot" data-lightbox="portfolio" data-src="/brian/img/portfolio/dashboardD3-large.png" data-caption="Interactive dashboards with R-Shiny, plotly, and D3.js"><img src="/brian/img/portfolio/dashboardD3-small.png" alt="Interactive Data Dashboards" loading="lazy" /></button>
-						<div class="body">
-							<h3>Interactive Dashboards</h3>
-							<p class="sub">Real-time and web-served</p>
-							<p>Interactive dashboards with <span class="nw">R-Shiny</span>, plotly, and D3.js</p>
-						</div>
-					</article>
-					<article class="work reveal" data-cat="ds">
-						<button class="shot" data-lightbox="portfolio" data-src="/brian/img/portfolio/plots-large.png" data-caption="Data Visualizations with Plotly, ggplot, D3.js, Bokeh, etc."><img src="/brian/img/portfolio/plots-small.png" alt="Data Mining, analytics and Consulting" loading="lazy" /></button>
-						<div class="body">
-							<h3>Data Analytics and Consulting</h3>
-							<p class="sub">Modern Visualizations (Plotly, Bokeh...)</p>
-							<p>Data Visualizations with Plotly, ggplot, D3.js, Bokeh, etc.</p>
-						</div>
-					</article>
-					<article class="work reveal" data-cat="code">
-						<button class="shot" data-lightbox="portfolio" data-src="/brian/img/portfolio/webapps-large.png" data-caption="Responsive webapps (node.js, js, scala, SQL, Play/Spring, Ionic)"><img src="/brian/img/portfolio/webapps-small.png" alt="Web Apps (Ionic, Flask etc.)" loading="lazy" /></button>
-						<div class="body">
-							<h3>Web Apps</h3>
-							<p class="sub">Responsive and Cross-Platform</p>
-							<p>Responsive webapps (node.js, js, scala, SQL, Play/Spring, Ionic)</p>
-						</div>
-					</article>
-					<article class="work reveal" data-cat="ds code">
-						<button class="shot" data-lightbox="portfolio" data-src="/brian/img/portfolio/kaggle-large.png" data-caption="Machine Learning Practical Applications"><img src="/brian/img/portfolio/kaggle-small.png" alt="Natural Language Processing: Word Imputation" loading="lazy" /></button>
-						<div class="body">
-							<h3>NLP: Word Imputation</h3>
-							<p class="sub">Via Kaggle Billion Words Imputation Challenge</p>
-							<p>Machine Learning Practical Applications</p>
-						</div>
-					</article>
-					<article class="work reveal" data-cat="social">
-						<button class="shot" data-lightbox="portfolio" data-src="/brian/img/portfolio/ucan-large.png" data-caption="Making assistive and inclusive prototypes for neglected challenges faced by campus goers."><img src="/brian/img/portfolio/ucan-small.png" alt="University Campus Ability Network" loading="lazy" /></button>
-						<div class="body">
-							<h3>University Campus Ability Network</h3>
-							<p class="sub">Student-run, community served</p>
-							<p>Making assistive and inclusive prototypes for neglected challenges faced by campus goers.</p>
-						</div>
-					</article>
-					<article class="work reveal" data-cat="code">
-						<button class="shot" data-lightbox="portfolio" data-src="/brian/img/portfolio/wrecker-large.png" data-caption="RogueLike Space Salvage (C)"><img src="/brian/img/portfolio/wrecker-small.png" alt="Wrecker (C, with BearLibTerminal)" loading="lazy" /></button>
-						<div class="body">
-							<h3>Wrecker</h3>
-							<p class="sub">Game Development</p>
-							<p>RogueLike Space Salvage (C)</p>
-						</div>
+					<article class="skill reveal">
+						<h3>Software &amp; Infrastructure</h3>
+						<ul>
+							<li>Python, SQL, Pydantic and Prefect</li>
+							<li>CI/CD, testing and performance profiling</li>
+							<li>AWS, Azure, Docker and Kubernetes</li>
+							<li>Postgres, MySQL and Redis</li>
+						</ul>
 					</article>
 				</div>
 			</div>
@@ -153,10 +94,50 @@
 				</header>
 				<ol class="timeline">
 					<li class="reveal">
-						<span class="when">Jan 2019 &ndash; Present</span>
-						<h3><a href="https://exvivo.com/" target="_blank" rel="noopener">ExVivo</a></h3>
-						<p class="role">Data Engineer - Computer Vision</p>
-						<p>Building scalable data systems for a new age of allergy testing.</p>
+						<span class="when">Apr 2026 &ndash; Present</span>
+						<h3>IFS Nexus Black</h3>
+						<p class="role">Principal AI Engineer &middot; London, UK</p>
+						<p>Agentic-first venture building full-stack software for industrial applications.</p>
+						<p>Primary AI Owner for Resolve, the flagship app: $1MM to $17.8MM ARR in 7 months. Led performance profiling and AI quality, building cross-product tracking, benchmarking and AI evaluations, including agentic self-improvement with limited tracking data.</p>
+						<p><strong>Tools:</strong> Custom harnesses, Coralogix, LangSmith, OpenTelemetry, Railway, Jev/Laya, Expo, uv, Ruff, ty, Redis, Postgres and Kubernetes.</p>
+					</li>
+					<li class="reveal">
+						<span class="when">Jan 2024 &ndash; Apr 2026</span>
+						<h3>Contract work</h3>
+						<p class="role">Machine Learning Engineer &middot; London, UK</p>
+						<p>Productionising LLM systems for Thomson Reuters, Thema and Xapien: legal document retrieval and contract customisation; financial document extraction and large-scale LLM web indexing; and custom-trained relationship classifiers.</p>
+						<p><strong>Tools:</strong> PyTorch, spaCy, AWS, Azure AI, Hugging Face, LangChain, Pydantic, Prefect and Sentry.</p>
+					</li>
+					<li class="reveal">
+						<span class="when">Aug 2023 &ndash; Jan 2024</span>
+						<h3>OverWork</h3>
+						<p class="role">Founder &middot; London, UK</p>
+						<p>Stealth-phase startup building software for nurses.</p>
+						<p><strong>Tools:</strong> Kedro, MLflow, Terraform, AWS, Hugging Face, RedisVL, Pydantic, uv, Flutter/Dart, Firebase and GitHub Actions.</p>
+					</li>
+					<li class="reveal">
+						<span class="when">Oct 2022 &ndash; Aug 2023</span>
+						<h3>Hazy</h3>
+						<p class="role">Machine Learning Engineer &middot; London, UK</p>
+						<p>Differentially private synthetic data generators using Bayesian networks. Acquired by SAS.</p>
+						<p>Led a benchmarking framework, building CI/CD reporting pipelines to catch and eliminate model-quality regressions across arbitrary datasets, including unseen client data.</p>
+						<p><strong>Tools:</strong> Kedro, CircleCI, Pydantic, SQL, PyTorch, pytest, Docker and Streamlit.</p>
+					</li>
+					<li class="reveal">
+						<span class="when">May 2019 &ndash; Sep 2022</span>
+						<h3>Thomson Reuters Labs</h3>
+						<p class="role">Data Scientist &middot; London, UK</p>
+						<p>ML and AI for products across Legal, Reuters News, Tax &amp; Accounting, and Government. Worked on real-time legal Practice Note processing and classification.</p>
+						<p>Led legal matter taxonomy mapping, saving multiple law firms millions per year, and a denoising variational autoencoder project for text-tabular data generation.</p>
+						<p><strong>Tools:</strong> BERT, RoBERTa, TextRank, Word2Vec, Doc2Vec, Kedro, AWS, Azure, MySQL, spaCy, SciPy, NumPy, Pandas, scikit-learn, PyTorch and Docker.</p>
+					</li>
+					<li class="reveal">
+						<span class="when">Jan 2019 &ndash; May 2019</span>
+						<h3>Kenota Health (formerly <a href="https://exvivo.com/" target="_blank" rel="noopener">ExVivo</a>)</h3>
+						<p class="role">Data Engineer - Computer Vision &middot; Waterloo, Canada</p>
+						<p>Low-sample allergy and disease testing via bio-agents and computer vision. Database administration, computer vision algorithm implementation and intern mentoring.</p>
+						<p>Led blood bubble detection using classical computer vision and deep learning; worked on antigen assay detection and strip verification with an in-house testing interface.</p>
+						<p><strong>Tools:</strong> YOLOv3, Keras, TensorFlow, OpenCV, scikit-image, superpixels, spectral analysis, CMOS cameras, MySQL, Flask and PyQt.</p>
 					</li>
 					<li class="reveal">
 						<span class="when">May 2018 &ndash; Jan 2019</span>
@@ -207,10 +188,11 @@
 				</header>
 				<div class="schools">
 					<article class="school reveal">
-						<span class="when">Jan 2018 &ndash; Present</span>
+						<span class="when">Jan 2018 &ndash; Nov 2023</span>
 						<h3>University of Waterloo</h3>
-						<p class="role">MMath - Data Science</p>
-						<p>Full-stack experience in Data Engineering and Data science. Including database systems implementation, hardware and software (Hadoop, Spark, etc.), and ML engineering methods algorithms and statistics.</p>
+						<p class="role">MMath - Computer Science</p>
+						<p>Projects in distributed computing (Hadoop, Spark), spectral clustering and CNNs. Research in clustering and biologically plausible network architectures.</p>
+						<p>Coursework complete; thesis paused: GANs for cuttlefish camouflage.</p>
 					</article>
 					<article class="school reveal">
 						<span class="when">2014 &ndash; 2017</span>
@@ -233,54 +215,42 @@
 		<section class="block on-night" id="reading">
 			<div class="container shelf">
 				<div class="reveal">
-					<h2>Currently working on</h2>
-					<p class="aside">Or reading</p>
+					<h2 class="reading-title">Currently reading</h2>
 					<ol class="books">
-						<li><b>Introduction to Probability</b><span>Jessica Hwang and Joseph Blitzstein - 2014</span></li>
-						<li><b>The Elements of Statistical Learning</b><span>Data Mining, Inference, and Prediction - Hastie et al. 2013</span></li>
-						<li><b>Python for Finance</b><span>Analyze Big Financial Data - Hilpisch 2014</span></li>
-						<li><b>The Grammar of Graphics</b><span>Second Ed. - Wilkinson 2005</span></li>
+						<li><b><a href="https://www.goodreads.com/book/show/58484901-how-to-be-perfect" target="_blank" rel="noopener">How to Be Perfect</a></b><span>Michael Schur</span></li>
+						<li><b><a href="https://www.goodreads.com/book/show/168668.Catch_22" target="_blank" rel="noopener">Catch-22</a></b><span>Joseph Heller</span></li>
+						<li><b><a href="https://www.goodreads.com/book/show/42121346-the-forager-s-calendar" target="_blank" rel="noopener">The Forager&rsquo;s Calendar</a></b><span>John Wright</span></li>
+						<li><b><a href="https://www.goodreads.com/book/show/14935.Sense_and_Sensibility" target="_blank" rel="noopener">Sense and Sensibility</a></b><span>Jane Austen</span></li>
 					</ol>
 				</div>
-				<div class="reveal">
-					<h2>Past Projects</h2>
+				<div class="reveal" id="portfolio">
+					<h2 id="past-projects">Past Projects: The <em>Before (LLM) Times</em></h2>
 					<p class="aside">Or readings/coding</p>
 					<ol class="books">
 						<li><b><a href="/brian/zpm/">Zero Pi Model cluster: Personal Hadoop micro-cluster.</a></b><span>Completed: May 2018</span></li>
 						<li><b>Hacking, The Art of Exploitation</b><span>Second Ed. - Erickson 2008. Completed: Nov 2017</span></li>
 						<li><b>Python Machine Learning</b><span>First Ed. - Sebastian Raschka. Completed: Mar 2017</span></li>
+						<li class="project"><b>Tikkun Olam Makers: Alberta</b><span>Co-founder and Organizer<br />72-hour makeathon addressing neglected challenges. Help one, help many.</span><button class="shot" data-lightbox="portfolio" data-src="/brian/img/portfolio/tom-large.png" data-caption="72-hour makeathon addressing neglected challenges. Help one, help many."><img src="/brian/img/portfolio/tom-small.png" alt="TOM:CGY Makeathon" loading="lazy" /></button></li>
+						<li class="project"><b>Co-founder &amp; COO</b><span>Engineering and Consulting Services<br />Mechanical engineering consultation, fabrication, inspection, and product design company in natural gas physical separator and filtration packages.</span><button class="shot" data-lightbox="portfolio" data-src="/brian/img/portfolio/optimized/alta-large.webp" data-caption="Mechanical engineering consultation, fabrication, inspection, and product design company in natural gas physical separator and filtration packages."><img src="/brian/img/portfolio/optimized/alta-small.webp" alt="Engineering Consulting Services" loading="lazy" /></button></li>
+						<li class="project"><b>Interactive Dashboards</b><span>Real-time and web-served<br />Interactive dashboards with R-Shiny, plotly, and D3.js</span><button class="shot" data-lightbox="portfolio" data-src="/brian/img/portfolio/dashboardD3-large.png" data-caption="Interactive dashboards with R-Shiny, plotly, and D3.js"><img src="/brian/img/portfolio/dashboardD3-small.png" alt="Interactive Data Dashboards" loading="lazy" /></button></li>
+						<li class="project"><b>Data Analytics and Consulting</b><span>Modern Visualizations (Plotly, Bokeh...)<br />Data Visualizations with Plotly, ggplot, D3.js, Bokeh, etc.</span><button class="shot" data-lightbox="portfolio" data-src="/brian/img/portfolio/plots-large.png" data-caption="Data Visualizations with Plotly, ggplot, D3.js, Bokeh, etc."><img src="/brian/img/portfolio/plots-small.png" alt="Data Mining, analytics and Consulting" loading="lazy" /></button></li>
+						<li class="project"><b>Web Apps</b><span>Responsive and Cross-Platform<br />Responsive webapps (node.js, js, scala, SQL, Play/Spring, Ionic)</span><button class="shot" data-lightbox="portfolio" data-src="/brian/img/portfolio/webapps-large.png" data-caption="Responsive webapps (node.js, js, scala, SQL, Play/Spring, Ionic)"><img src="/brian/img/portfolio/webapps-small.png" alt="Web Apps (Ionic, Flask etc.)" loading="lazy" /></button></li>
+						<li class="project"><b>NLP: Word Imputation</b><span>Via Kaggle Billion Words Imputation Challenge<br />Machine Learning Practical Applications</span><button class="shot" data-lightbox="portfolio" data-src="/brian/img/portfolio/kaggle-large.png" data-caption="Machine Learning Practical Applications"><img src="/brian/img/portfolio/kaggle-small.png" alt="Natural Language Processing: Word Imputation" loading="lazy" /></button></li>
+						<li class="project"><b>University Campus Ability Network</b><span>Student-run, community served<br />Making assistive and inclusive prototypes for neglected challenges faced by campus goers.</span><button class="shot" data-lightbox="portfolio" data-src="/brian/img/portfolio/ucan-large.png" data-caption="Making assistive and inclusive prototypes for neglected challenges faced by campus goers."><img src="/brian/img/portfolio/ucan-small.png" alt="University Campus Ability Network" loading="lazy" /></button></li>
+						<li class="project"><b>Wrecker</b><span>Game Development<br />RogueLike Space Salvage (C)</span><button class="shot" data-lightbox="portfolio" data-src="/brian/img/portfolio/wrecker-large.png" data-caption="RogueLike Space Salvage (C)"><img src="/brian/img/portfolio/wrecker-small.png" alt="Wrecker (C, with BearLibTerminal)" loading="lazy" /></button></li>
 					</ol>
 				</div>
 			</div>
 		</section>
 
-		<!-- Contact -->
-		<section class="block" id="contact">
-			<div class="container">
-				<header class="reveal">
-					<h2>Contact</h2>
-				</header>
-				<ul class="contact reveal">
-					<li><i class="fas fa-map-marker-alt" aria-hidden="true"></i><span class="k">Location</span><span>Waterloo, ON<br />Canada</span></li>
-					<li><i class="fas fa-envelope" aria-hidden="true"></i><span class="k">Email</span><a href="mailto:b@cechmanek.ca">b@cechmanek.ca</a></li>
-					<li><i class="fas fa-phone" aria-hidden="true"></i><span class="k">Phone</span><a href="tel:+14039983628">+1 403 998 3628</a></li>
-				</ul>
-				<ul class="social reveal">
-					<li><a href="https://twitter.com/BrianCechmanek" target="_blank" rel="noopener" aria-label="Twitter"><i class="fab fa-twitter" aria-hidden="true"></i></a></li>
-					<li><a href="https://github.com/brianCechmanek" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github" aria-hidden="true"></i></a></li>
-					<li><a href="https://www.instagram.com/b.checks/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a></li>
-					<li><a href="https://ca.linkedin.com/in/brian-cechmanek-62a00ab1" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a></li>
-				</ul>
-			</div>
-		</section>
 	</main>
 
 	<!-- Footer -->
-	<footer class="sky">
+	<footer class="sky" id="footer">
 		<div class="bg" aria-hidden="true"></div>
 		<div class="container">
 			<div class="links">
-				<a href="https://ca.linkedin.com/in/brian-cechmanek-62a00ab1" target="_blank" rel="noopener"><i class="fab fa-linkedin-in" aria-hidden="true"></i> LinkedIn</a>
+				<a href="https://www.linkedin.com/in/brian-erdei" target="_blank" rel="noopener"><i class="fab fa-linkedin-in" aria-hidden="true"></i> LinkedIn</a>
 				<a href="https://github.com/brianCechmanek" target="_blank" rel="noopener"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
 				<a href="../"><i class="fas fa-users" aria-hidden="true"></i> The Cechmaneks</a>
 				<a href="#top"><i class="fas fa-arrow-up" aria-hidden="true"></i> Back to top</a>
@@ -299,21 +269,6 @@
 	</dialog>
 
 	<script>
-		// Portfolio filter: <button data-filter="ds"> shows .work[data-cat~="ds"]; "*" shows all.
-		(function () {
-			var btns = document.querySelectorAll('.filters button');
-			var works = document.querySelectorAll('.work');
-			btns.forEach(function (btn) {
-				btn.addEventListener('click', function () {
-					var f = btn.dataset.filter;
-					btns.forEach(function (b) { b.setAttribute('aria-pressed', String(b === btn)); });
-					works.forEach(function (w) {
-						w.hidden = f !== '*' && w.dataset.cat.split(' ').indexOf(f) < 0;
-					});
-				});
-			});
-		})();
-
 		// Lightbox: <button data-lightbox="group" data-src="..." data-caption="...">. Only visible items are browsed.
 		(function () {
 			var dlg = document.querySelector('dialog.lightbox');

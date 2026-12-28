@@ -1,0 +1,13 @@
+{
+  "name": "cechmanek-family-site",
+  "private": true,
+  "scripts": {
+    "dev": "bun serve.ts",
+    "build": "bun scripts/build.ts",
+    "test": "bun run build && bun test",
+    "optimize:images": "bun scripts/optimize-images.ts"
+  },
+  "engines": {
+    "bun": ">=1.2.0"
+  }
+}

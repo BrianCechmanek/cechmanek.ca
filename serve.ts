@@ -7,7 +7,7 @@ const port = Number(process.argv[2] ?? 3000);
 let version = 0;
 watch(root, { recursive: true }, (_event, filename) => {
   const name = filename?.toString() ?? "";
-  if (!name || /(^|\/)(\.git|trials)(\/|$)/.test(name) || /(^|\/)\.|\.sw[op]$/.test(name)) return;
+  if (!name || /(^|\/)(\.git|trials|dist|node_modules)(\/|$)/.test(name) || /(^|\/)\.|\.sw[op]$/.test(name)) return;
   version++;
 });
 
