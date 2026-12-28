@@ -1,2 +1,6 @@
 # secrets
 .env
+
+# theme trials: downloaded theme sources + per-theme demo pages (local only)
+trials/*
+!trials/serve.ts
