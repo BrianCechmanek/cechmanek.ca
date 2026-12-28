@@ -4,3 +4,6 @@
 # theme trials: downloaded theme sources + per-theme demo pages (local only)
 trials/*
 !trials/serve.ts
+!trials/main/
+trials/main/*
+!trials/main/03-aerial/

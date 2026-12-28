@@ -1,0 +1,73 @@
+<!DOCTYPE HTML>
+<!--
+	Aerial by HTML5 UP | html5up.net | @ajlkn
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
+<html lang="en">
+	<head>
+		<title>The Cechmaneks</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<link rel="stylesheet" href="assets/css/main.css" />
+		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+		<style>
+			/* faster intro: title ~0.2s, cards ~0.45-0.65s (theme default: 2.25s / 2.5-3.5s) */
+			#wrapper { animation-duration: 1s !important; }
+			#overlay { animation-duration: .8s !important; animation-delay: .2s !important; }
+			#header { animation-duration: .6s !important; animation-delay: .15s !important; }
+			#header nav.people li { animation-duration: .5s !important; }
+			#header nav.people li:nth-child(1) { animation-delay: .45s !important; }
+			#header nav.people li:nth-child(2) { animation-delay: .55s !important; }
+			#header nav.people li:nth-child(3) { animation-delay: .65s !important; }
+			#overlay { background-image: url("assets/css/images/overlay-pattern.png") !important; background-size: auto !important; background-repeat: repeat !important; }
+			#header nav.people ul { display: flex; flex-wrap: wrap; justify-content: center; gap: 1.25em; margin-top: 2em; }
+			#header nav.people li { padding: 0; width: auto; height: auto; line-height: 1.4; }
+			#header nav.people li a {
+				display: block; width: 14em; height: auto; line-height: 1.4; border-radius: 6px; border: solid 1px rgba(255,255,255,.8); transition: background .2s;
+				padding: 1em 1.25em; text-align: center; text-decoration: none;
+			}
+			#header nav.people li a:before { display: none; }
+			#header nav.people li a:hover { background: rgba(255,255,255,.15); }
+			#header nav.people span { position: static !important; width: auto !important; height: auto !important; overflow: visible !important; }
+			#header nav.people strong { display: block; font-size: 1.35em; font-weight: 900; letter-spacing: .1em; text-transform: uppercase; margin-bottom: .3em; }
+			#header nav.people span { display: block; font-size: .8em; opacity: .85; }
+			#header nav.people strong .aka { font-size: .65em; font-weight: 400; letter-spacing: .05em; text-transform: none; opacity: .9; }
+			/* round thumbnail, zoomed onto the face: --x/--y = face position in the photo, --z = zoom */
+			#header nav.people .thumb { display: block !important; width: 6.5em !important; height: 6.5em !important; margin: .25em auto .9em; border-radius: 50%; overflow: hidden !important; border: 3px solid rgba(255,255,255,.9); box-shadow: 0 4px 14px rgba(0,0,0,.2); font-size: 1em !important; opacity: 1 !important; }
+			#header nav.people .thumb img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: var(--x) var(--y); transform: scale(var(--z)); transform-origin: var(--x) var(--y); transition: transform .25s; }
+			#header nav.people li a:hover .thumb img { transform: scale(calc(var(--z) * 1.08)); }
+			@media screen and (max-width: 736px) {
+				#main { overflow-y: auto; }
+				#header nav.people ul { flex-direction: column; align-items: center; gap: .75em; margin-top: 1.25em; }
+				#header nav.people li a { display: grid; grid-template-columns: 4.5em 1fr; column-gap: 1em; align-items: center; width: 19em; padding: .7em 1em; text-align: left; }
+				#header nav.people .thumb { grid-row: 1 / span 3; width: 4.5em !important; height: 4.5em !important; margin: 0; }
+				#header nav.people strong { font-size: 1.1em; margin-bottom: .1em; }
+			}
+		</style>
+	</head>
+	<body class="is-preload">
+		<div id="wrapper">
+			<div id="bg"></div>
+			<div id="overlay"></div>
+			<div id="main">
+				<header id="header">
+					<h1>The Cechmaneks</h1>
+					<p>Three siblings &nbsp;&bull;&nbsp; Three careers &nbsp;&bull;&nbsp; One surname</p>
+					<nav class="people">
+						<ul>
+							<li><a href="paula/"><span class="thumb" style="--x: 37%; --y: 22%; --z: 1.8;"><img src="/img/paula.png" alt="Paula Cechmanek" /></span><strong>Paula</strong><span>Developmental Biologist &amp; Artist</span><span>How we see, before you can see.</span></a></li>
+							<li><a href="/justin/"><span class="thumb" style="--x: 50%; --y: 15%; --z: 1.3;"><img src="/img/grant.jpg" alt="Grant (Justin) Cechmanek" /></span><strong>Grant <small class="aka">(Justin)</small></strong><span>Machine Learning Engineer</span><span>Better humans, through machines.</span></a></li>
+							<li><a href="/brian/"><span class="thumb" style="--x: 70%; --y: 25%; --z: 1.6;"><img src="/img/brian.jpg" alt="Brian Cechmanek" /></span><strong>Brian</strong><span>Data Scientist</span><span>Loves good data, hates bad statistics.</span></a></li>
+						</ul>
+					</nav>
+				</header>
+				<footer id="footer">
+					<span class="copyright">&copy; The Cechmaneks. Design: <a href="https://html5up.net">HTML5 UP</a>.</span>
+				</footer>
+			</div>
+		</div>
+		<script>
+			document.addEventListener('DOMContentLoaded', function() { document.body.classList.remove('is-preload'); });
+		</script>
+	</body>
+</html>
