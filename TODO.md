@@ -9,7 +9,7 @@
 - **Paula's page (Aerial style): `trials/main/03-aerial/paula/`** (served at `/3/paula/`).
   Sections: hero, About, Publications (abstracts collapsible), Presentations, Gallery (lightbox).
   No jQuery; vanilla JS lightbox (`<dialog>`) + scroll reveal. Images still load from `/paula/images/`.
-  To confirm with Paula: painting titles (taken from file names), current role/affiliation, photo choices.
+  Painting titles from file names are approved. To confirm with Paula: current role/affiliation, photo choices.
 - **Colour reference — liked #18 Grayscale's palette** (Start Bootstrap, MIT); may reuse later.
   Theme source kept at `trials/_src/sb-grayscale/`.
   - primary (teal): `#64a19d`
