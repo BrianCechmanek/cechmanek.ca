@@ -1,15 +1,12 @@
 # TODO
 
-## Theme trials
+## Site redesign
 
-- **Main page: chosen theme is #3 Aerial** (HTML5 UP, CC BY 3.0 — credit required).
-  Working copy: `trials/main/03-aerial/index.html`; run `bun trials/serve.ts main 3000`.
-  Changes from stock: diagonal-line overlay removed, faster intro animation, sibling cards with
-  face-cropped thumbnails (order: Paula, Grant (Justin), Brian; Grant links to /justin/), compact card layout on mobile.
-- **Paula's page (Aerial style): `trials/main/03-aerial/paula/`** (served at `/3/paula/`).
-  Sections: hero, About, Publications (abstracts collapsible), Presentations, Gallery (lightbox).
-  No jQuery; vanilla JS lightbox (`<dialog>`) + scroll reveal. Images still load from `/paula/images/`.
-  Painting titles from file names are approved. To confirm with Paula: current role/affiliation, photo choices.
+- Main page and personal pages use Aerial (HTML5 UP, CC BY 3.0 — credit required).
+  Edit `index.html`, `paula/`, `justin/` and `brian/` directly; preview with `bun serve.ts`.
+  Images remain in the existing folders. Shared theme assets are in `assets/aerial/`.
+- Paula's painting titles from file names are approved. Confirm her current role/affiliation and photo choices.
+- Justin and Brian page drafts and content questions are documented in `justin/NOTES.md` and `brian/NOTES.md`.
 - **Colour reference — liked #18 Grayscale's palette** (Start Bootstrap, MIT); may reuse later.
   Theme source kept at `trials/_src/sb-grayscale/`.
   - primary (teal): `#64a19d`
