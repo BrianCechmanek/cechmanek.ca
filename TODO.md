@@ -2,8 +2,10 @@
 
 ## Theme trials
 
-- **Main page shortlist:** #1 Identity, #3 Aerial, #7 Multiverse (HTML5 UP, CC BY 3.0 — credit required).
-  Trial pages in `trials/main/`; run `bun trials/serve.ts main 3000`.
+- **Main page: chosen theme is #3 Aerial** (HTML5 UP, CC BY 3.0 — credit required).
+  Working copy: `trials/main/03-aerial/index.html`; run `bun trials/serve.ts main 3000`.
+  Changes from stock: diagonal-line overlay removed, faster intro animation, sibling cards with
+  face-cropped thumbnails (order: Brian, Paula, Grant), compact card layout on mobile.
 - **Colour reference — liked #18 Grayscale's palette** (Start Bootstrap, MIT); may reuse later.
   Theme source kept at `trials/_src/sb-grayscale/`.
   - primary (teal): `#64a19d`
